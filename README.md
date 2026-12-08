@@ -1,5 +1,9 @@
 # Senja Emas Cup
 
+[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/c/best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/Tigapandax/soccer-1208-akun1/rank.svg)](https://make.fun/c/best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/Tigapandax/soccer-1208-akun1/reward.svg)](https://make.fun/c/best-soccer-game-20261207-1600)
+
 A 5-a-side village soccer derby at dusk: BANTENG (red) vs KANCIL (yellow) on a
 dirt-and-grass pitch with string lights, food stalls and two mud patches that
 kill the ball and slip sprinters.
